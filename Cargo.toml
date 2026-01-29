@@ -1,0 +1,14 @@
+cargo-features = ["edition2024"]
+[package]
+name = "blueshift-secp256r1-vault"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["lib", "cdylib"]
+
+[dependencies]
+pinocchio = "0.10.1"
+pinocchio-secp256r1-instruction = "0.1.2"
+pinocchio-system = "0.5.0"
+solana-address = { version = "2.0.0", features = ["curve25519"] }
